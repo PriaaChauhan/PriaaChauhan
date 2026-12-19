@@ -4,7 +4,7 @@
 
 ![Software Engineer](https://img.shields.io/badge/Software_Engineer-3b82f6?style=for-the-badge) &nbsp;→&nbsp; ![AI Automation and GenAI](https://img.shields.io/badge/AI_Automation_and_GenAI-8b5cf6?style=for-the-badge)
 
-Full-Stack · Real-Time Systems · RAG · n8n Workflows
+Full-Stack · Real-Time Systems · RAG · LLM · Workflows
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/priyachauhan21)
 [![Email](https://img.shields.io/badge/Email-8b5cf6?style=flat-square&logo=gmail&logoColor=white)](mailto:priachauhan0502@gmail.com)
