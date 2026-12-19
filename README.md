@@ -1,201 +1,134 @@
-# <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+a+Software+Developer!;Welcome+to+my+Profile!" />
-</div>
+# Priya Chauhan
 
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=YourUsername.YourUsername" />
+\<p align="center">   \<strong>Software Engineer | Backend & IoT Systems | AI Application Development\</strong> \</p>
 
-<h3 align="center">🚀 Full Stack Developer | IoT Specialist | UI/UX Enthusiast from India 🇮🇳</h3>
+\<p align="center">   Building reliable software, connected systems, and practical AI-powered applications. \</p>
 
-<br/>
-
-<div align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
-</div>
+\<p align="center">   \<a href="[https://github.com/PriaaChauhan](https://github.com/PriaaChauhan)">GitHub\</a> •   \<a href="[https://linkedin.com/in/priyachauhan21](https://linkedin.com/in/priyachauhan21)">LinkedIn\</a> •   \<a href="mailto\:priachauhan0502\@gmail.com">Email\</a> \</p>
 
 ---
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25"> About Me
+## About
 
-<div align="center">
- 
- 🔭 Currently working as **Software Developer at Original Innovation LLP**
- 
- 🌱 Building innovative solutions with **React.js, Node.js, IoT Systems & Microservices**
+I'm a Software Developer with professional experience in full-stack development, backend systems, IoT device management, and real-time communication.
 
- 💼 Experienced in **Full-Stack Development, Embedded Systems & Real-time Communication**
+My work involves building web interfaces, integrating hardware and software systems, developing REST APIs, and working with event-driven architectures.
 
- 💬 Ask me about **IoT firmware, WebSockets, NATS, Smart Switches, or Microservices Architecture**
- 
- 📫 How to reach me: **[LinkedIn](https://linkedin.com/in/priyachauhan21)** | **[Email](mailto:priachauhan0502@gmail.com)**
+Alongside my software engineering experience, I'm expanding into **Generative AI and AI application development**, with a focus on LLM-powered workflows, RAG systems, intelligent automation, and backend integrations.
 
- ⚡ Fun fact: **Built custom firmware for IoT devices handling 2000+ concurrent requests!**
-  
-</div>
+I enjoy understanding how systems work end-to-end — from the user interface and API layer to databases, messaging systems, and device-level communication.
 
----
+**Currently working as:** Junior Software Developer at Original Innovation LLP
+**Based in:** India
 
-## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> Tech Stack & Tools
+## Areas of Focus
 
-<img align="right" height="150" src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" />
+- **Software Engineering:** Full-stack development, REST APIs, backend integration.
+- **Real-Time Systems:** WebSockets, NATS, event-driven communication.
+- **IoT & Networking:** Smart switches, device management, SNMP, RTSP.
+- **AI Application Development:** LLM integrations, RAG, AI agents, workflow automation.
+- **System Engineering:** Docker, Linux, database integration, debugging and performance optimization.
 
-### 🖥️ Frontend Development
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs" />
-  <img src="https://skillicons.dev/icons?i=tailwind,bootstrap,materialui" />
-</div>
+## Technical Skills
 
-### 🔧 Backend Development
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,python" />
-  <img src="https://skillicons.dev/icons?i=mongodb,redis,elasticsearch,mysql" />
-</div>
+| Category                  | Technologies                               |
+| ------------------------- | ------------------------------------------ |
+| Languages                 | JavaScript, TypeScript, Python, C, Dart    |
+| Frontend                  | React.js, Next.js, HTML, CSS               |
+| Backend                   | Node.js, Express.js, REST APIs             |
+| Databases & Storage       | PostgreSQL, MongoDB, Redis, Elasticsearch  |
+| Messaging & Communication | WebSockets, NATS                           |
+| AI & Automation           | n8n, OpenAI, Qdrant, RAG, LLM integrations |
+| IoT & Networking          | SNMP, RTSP, TCP/IP, Embedded Systems       |
+| DevOps & Tools            | Docker, Linux, Git, GitHub, AWS, Postman   |
+| Mobile                    | Flutter                                    |
 
-### 🚀 DevOps & Cloud
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=docker,git,github,linux" />
-  <img src="https://skillicons.dev/icons?i=aws,nginx,ubuntu,vscode" />
-</div>
+## Professional Experience
 
-### 🎨 Design & Tools
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=figma,photoshop,wordpress" />
-  <img src="https://skillicons.dev/icons?i=selenium,postman" />
-</div>
+### Original Innovation LLP
 
-### 📱 Mobile & IoT
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,c,arduino" />
-  <img src="https://skillicons.dev/icons?i=raspberrypi" />
-</div>
+**Junior Software Developer | November 2024 – Present**
 
----
+Working on software development and integration for IoT and network-connected systems.
 
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="25"> Professional Experience
+Selected engineering contributions:
 
-### 🏢 **Original Innovation LLP** - *Junior Software Developer*
-*November 2024 – Present*
+- Developed web interfaces for smart network switch configuration, including VLAN, SNMP, QoS, and port mirroring.
+- Worked on real-time device communication and dashboard updates.
+- Contributed to PoE battery monitoring and device status visualization.
+- Integrated camera streaming functionality using FFmpeg and HLS.
+- Worked with Raspberry Pi-based server systems, NGINX, and WebSockets.
+- Developed automated UI testing workflows using Python and Selenium.
+- Worked with backend services, NATS messaging, and microservice-based components.
 
-<div align="center">
-  <img src="https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif" width="400"/>
-</div>
+### Previous Experience
 
-#### 🔥 Key Achievements:
-- 🌐 **IoT Smart Switches**: Developed UI for VLAN, SNMP, QoS, Port Mirroring with real-time updates
-- 🔋 **PoE Battery Management**: Built monitoring system for voltage and battery status
-- 🚪 **Door Lock System**: Implemented FFmpeg, HLS streaming, and camera integration
-- ⚡ **Raspberry Pi Server**: Handled 2000+ concurrent requests using NGINX & WebSockets
-- 🤖 **Automated Testing**: Created Python3 + Selenium testing framework
-- 📊 **Real-time Dashboard**: Built IoT device monitoring with threshold configuration
+- **Frontend Developer Intern** — Dizilooks Advertising (June – September 2024)
+- **WordPress Developer** — Infotech Evolutions (May – December 2023)
 
-### 💼 **Previous Experience**
-- **Frontend Developer Intern** at *Dizilooks Advertising* (June - Sep 2024)
-- **WordPress Developer** at *Infotech Evolutions* (May - Dec 2023)
+## Selected Projects
 
----
+### 1. AI-Powered Support Operations System
 
-## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="25"> Featured Projects
+**Technologies:** n8n, OpenAI, Qdrant, RAG, Webhooks
 
-<div align="center">
+An AI-powered support workflow designed to process customer queries and assist support operations.
 
-### 🔥 Smart Network Switch Management
+- Validates incoming support requests.
+- Uses an LLM to classify tickets by category, priority, and sentiment.
+- Retrieves relevant information from a knowledge base using Qdrant.
+- Includes duplicate ticket detection and conditional routing.
+- Stores ticket information for tracking.
+- Supports a separate human approval workflow through an API endpoint.
 
+### 2. AI Support Ticket Routing
 
-### 🌐 Real-time IoT Dashboard  
+**Technologies:** n8n, OpenAI, REST APIs, Data Tables
 
+An automated workflow for organizing and routing incoming customer support requests.
 
-### 🔒 Microservices Door Lock System
+- Processes incoming requests through webhooks.
+- Uses AI-based classification to identify ticket categories and priorities.
+- Applies conditional routing and duplicate checks.
+- Structures and stores ticket information.
+- Returns standardized API responses.
 
+### 3. AI Lead Automation
 
-### 🤖 Automated UI Testing Tool
+**Technologies:** n8n, LLM Integration, Webhooks, API Automation
 
+An automation project focused on processing incoming leads and reducing manual handling through AI-assisted workflows.
 
-</div>
+### 4. IoT Smart Switch Management
 
----
+**Technologies:** JavaScript, Node.js, WebSockets, SNMP, NATS
 
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="25"> Certifications & Education
+Worked on management interfaces and backend integrations for network-connected smart switches, covering configuration, device communication, and real-time updates.
 
-### 🎓 Education
-- **Bachelor of Science (B.Sc.)** - *Gurugram University* (2019-2022)
-- **Higher Secondary (12th)** - *Asian Public School* (2018-2019)
+## Education
 
-### 📜 Certifications
-<div align="center">
-  <img src="https://img.shields.io/badge/MERN%20Stack-Certificate-brightgreen?style=for-the-badge&logo=react" />
-  <img src="https://img.shields.io/badge/WordPress%20Development-Certificate-blue?style=for-the-badge&logo=wordpress" />
-</div>
+**Bachelor of Science (B.Sc.)**
+Gurugram University | 2019 – 2022
 
----
+**Higher Secondary Education**
+Asian Public School | 2018 – 2019
 
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="25"> Architecture & Skills
+## What I'm Currently Exploring
 
-<div align="center">
-  <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="400"/>
-</div>
+- Building practical LLM-powered applications.
+- Improving RAG retrieval quality and response reliability.
+- AI workflow automation and agent-based systems.
+- Python and PostgreSQL for backend and AI application development.
+- Designing scalable and maintainable backend architectures.
 
-### 🏗️ **Architecture Expertise**
-- **Microservices** | **Event-driven Architecture** | **Real-time Communication**
-- **WebSockets** | **NATS Messaging** | **RESTful APIs** | **TCP/IP Protocols**
+## Let's Connect
 
-### 🛠️ **System Integration**
-- **IoT Device Management** | **Network Switch Configuration** | **Embedded Systems**
-- **Performance Optimization** | **Memory Management** | **System Debugging**
+I'm interested in software engineering, backend development, IoT systems, and AI-powered application development.
 
-### 📊 **Data Management**
-- **MongoDB** | **Elasticsearch** | **Redis Caching** | **Real-time Analytics**
+\<p align="center">   \<a href="[https://linkedin.com/in/priyachauhan21](https://linkedin.com/in/priyachauhan21)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin)" alt="LinkedIn"/>   \</a>   \<a href="mailto\:priachauhan0502\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a>   \<a href="[https://github.com/PriaaChauhan](https://github.com/PriaaChauhan)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square\&logo=github)" alt="GitHub"/>   \</a> \</p>
 
 ---
 
-## <img src="https://media.giphy.com/media/Q7SKqn3G97xpmfSOvG/giphy.gif" width="25"> Connect With Me
-
-<div align="center">
-  <a href="https://linkedin.com/in/yourprofile" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:your.email@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://github.com/YourUsername" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://instagram.com/yourprofile" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</div>
-
----
-
-## <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="25"> Fun Facts & Achievements
-
-<div align="center">
-  <img src="https://media.giphy.com/media/3o7qDSOvfaCO9b3MlO/giphy.gif" width="300"/>
-</div>
-
-- 🚀 Built the first custom WebSocket layer for AMB82 chipset
-- 🔥 Handled 2000+ concurrent requests on Raspberry Pi server
-- 🌐 Developed real-time IoT dashboards with threshold alerts
-- 💡 Expert in microservices architecture and event-driven systems
-- 🛠️ Specialized in smart network switches (8380, 8367 series)
-- 🎯 Performance optimization enthusiast
-
----
-
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=25&center=true&vCenter=true&width=500&height=50&duration=4000&lines=Thanks+for+visiting!+🚀;Let's+build+something+amazing!+✨;Always+learning,+always+growing!+📚" />
-</div>
-
-<div align="center">
-  
-  **⭐ Don't forget to star my repositories if you find them interesting! ⭐**
-  
-  ![Profile Views](https://komarev.com/ghpvc/?username=YourUsername&color=blueviolet&style=flat-square&label=Profile+Views)
-  
-</div>
-
----
-
-<div align="center">
-  <img src="https://media.giphy.com/media/jpVnC65DmYeyRL4LHS/giphy.gif" width="100%" height="2"/>
-</div>
-
-*Made with ❤️ and lots of ☕*
+\<p align="center">
+&#x20; \<i>Engineering practical solutions. Learning continuously. Building with purpose.\</i>
+\</p>
